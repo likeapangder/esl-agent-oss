@@ -1,0 +1,30 @@
+# OAuth credentials & secrets — NEVER commit
+.config/
+*.keys.json
+*-credentials.json
+.gdrive-server-credentials.json
+.env
+
+# Temporary outputs (transcripts, email drafts, media)
+tmp/
+*.mp4
+*.mp3
+
+# Student profiles (excluding templates)
+students/*
+!students/_template.md
+
+# Local RAG vector store (esl-search skill)
+.rag/
+
+# Python / editor noise
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+env/
+venv/
+
+# Claude local configs that shouldn't be shared
+.claude/projects/
+.claude/memory/
